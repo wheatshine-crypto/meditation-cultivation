@@ -1,0 +1,29 @@
+name: Vendor face landmark model
+on:
+  push:
+    paths:
+      - ".github/workflows/vendor-model.yml"
+permissions:
+  contents: write
+jobs:
+  vendor-model:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Download MediaPipe face model into the site
+        run: |
+          mkdir -p assets
+          curl -fL --retry 3 --retry-delay 2 \
+            "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task" \
+            -o assets/face_landmarker.task
+          test -s assets/face_landmarker.task
+          ls -lh assets/face_landmarker.task
+      - name: Commit the model file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/face_landmarker.task
+          git commit -m "Vendor MediaPipe face landmark model" || exit 0
+          git push
