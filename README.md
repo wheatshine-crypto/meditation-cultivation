@@ -24,7 +24,7 @@ Open the game in a modern desktop or mobile browser:
 5. Opening your eyes for long enough ends the round. The game creates a failure snapshot showing the moment, the monsters and their speech bubbles, your time, cultivation rank and other round details.
 6. Close your eyes for about 2 seconds again to start another round.
 
-There is no need to press a separate “Start” button after the camera is ready.
+For the first round, close your eyes for about 2 seconds after the camera is ready. After a round ends, click **Play Again**; the game restores the live camera view and starts a 3-second countdown before the next round. Use the language button in the top-right corner to switch between English and Chinese; your choice is remembered in this browser.
 
 ### Camera, privacy and local data
 - The camera is used for on-device eye-state detection in your browser. The live camera stream is not intentionally uploaded to this project’s server.
@@ -66,7 +66,7 @@ When reporting a problem, please include your device, browser, whether you were 
 5. 如果系统检测到持续睁眼，本轮就会结束。游戏会生成一张破功记录截图，包含当时画面、妖怪和气泡、坚持时间、修炼等级等信息。
 6. 再次闭眼约 2 秒，即可自动开始下一轮。
 
-摄像头准备完成后，不需要另外点击“开始修炼”。
+首次修炼时，摄像头准备完成后闭眼约 2 秒即可开始。每轮结束后，点击**再来一局**，游戏会恢复实时摄像头画面并进行 3 秒倒计时，然后开始下一轮。点击右上角语言按钮可以在中文和 English 之间切换，浏览器会记住你的选择。
 
 ### 摄像头、隐私与本地数据
 - 摄像头用于在浏览器本机进行眼睛状态识别；项目不会主动把实时摄像头画面上传到服务器。
