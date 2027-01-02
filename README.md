@@ -5,7 +5,15 @@
 
 A small, open-source browser game about staying calm while mischievous monsters try to distract you. Close your eyes, keep your focus, and see how long you can cultivate!
 
+**Cultural inspiration and creative disclaimer**
+
+This game draws creative inspiration from relevant material in the Buddhist scripture *The Śūraṅgama Sūtra*. Some character names and concepts are taken from the text. All character designs, dialogue, actions, storylines, and interaction mechanics are original artistic adaptations created solely for entertainment and cultural expression. The game is not religious instruction, Dharma preaching, or guidance for spiritual practice, and does not express an evaluation of any religion, faith community, or religious person.
+
 一款以“闭眼修炼、抵抗妖怪干扰”为主题的开源浏览器小游戏。闭上眼睛，保持专注，看看你能坚持修炼多久！
+
+**文化创作说明**
+
+本游戏以佛教经典《楞严经》中的相关内容为文化创作灵感，部分角色名称和概念取自经文。游戏中的角色形象、对话、动作、剧情及互动机制均经过原创艺术改编，仅用于娱乐与文化创作，并非宗教教学、讲经或修行指导，也不代表对任何宗教、信仰群体或宗教人士的评价。
 
 ---
 
