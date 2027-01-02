@@ -25,3 +25,6 @@ assignees: ""
 
 ## Anything else?
 <!-- Please do not attach private photos or camera images containing people. -->
+
+
+You can also contact the maintainer directly: maiwheat@163.com or wheatshine@gmail.com.
