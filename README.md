@@ -47,6 +47,8 @@ Your feedback is welcome! You do not need to know how to code.
 - [Report a bug](https://github.com/wheatshine-crypto/meditation-cultivation/issues/new?template=bug_report.md)
 - [Suggest a feature or share feedback](https://github.com/wheatshine-crypto/meditation-cultivation/issues/new?template=feature_request.md)
 
+**Contact the maintainer by email:** [maiwheat@163.com](mailto:maiwheat@163.com) · [wheatshine@gmail.com](mailto:wheatshine@gmail.com)
+
 When reporting a problem, please include your device, browser, whether you were using portrait or landscape mode, what you expected, and what happened. **Do not post private photos, camera screenshots containing people, or other personal information.**
 
 ---
@@ -88,6 +90,8 @@ When reporting a problem, please include your device, browser, whether you were 
 
 - [报告 Bug / 游戏问题](https://github.com/wheatshine-crypto/meditation-cultivation/issues/new?template=bug_report.md)
 - [提出功能建议 / 分享体验](https://github.com/wheatshine-crypto/meditation-cultivation/issues/new?template=feature_request.md)
+
+**也可以直接通过邮件联系作者：** [maiwheat@163.com](mailto:maiwheat@163.com) · [wheatshine@gmail.com](mailto:wheatshine@gmail.com)
 
 提交问题时，最好说明设备型号、浏览器、使用横屏还是竖屏、原本预期的结果，以及实际发生的情况。**请不要上传包含真人的私人照片、摄像头截图或其他个人隐私信息。**
 
