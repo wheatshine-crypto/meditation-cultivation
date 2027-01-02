@@ -17,3 +17,6 @@ assignees: ""
 - Screen orientation: Portrait / Landscape
 
 Thank you for helping improve the game!
+
+
+Prefer email? Contact the maintainer at maiwheat@163.com or wheatshine@gmail.com.
